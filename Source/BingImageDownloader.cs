@@ -108,6 +108,7 @@ namespace BingImage
         {
             string url = "https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=8&mkt=" +
                          Uri.EscapeDataString(market);
+            client.Encoding = Encoding.UTF8;
             string json = client.DownloadString(url);
             BingImageResponse response = new JavaScriptSerializer().Deserialize<BingImageResponse>(json);
             if (response == null || response.images == null || response.images.Count == 0)
