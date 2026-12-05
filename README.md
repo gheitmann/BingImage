@@ -29,6 +29,9 @@ Regions: `de-DE`, `en-US`, `en-GB`, `en-AU`, `en-CA`, `fr-FR`, `ja-JP`,
 
 ## Install
 
+The release page provides an MPE1 (recommended) and a ZIP for manual installation.
+
+
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\BingImage.dll` to
    `<MediaPortal>\plugins\windows\BingImage.dll`.
