@@ -53,7 +53,7 @@ Requirements: Windows, .NET Framework 4.x, MediaPortal 1.39 installed.
 ```
 
 The script compiles `BingImage.dll` as AnyCPU and creates
-`dist\BingImage-1.0.0-AnyCPU.zip`.
+`dist\BingImage-1.0.1-AnyCPU.zip`.
 
 ## Notes
 
