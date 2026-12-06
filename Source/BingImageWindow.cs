@@ -95,6 +95,13 @@ namespace BingImage
                 string file = downloader.DownloadImage(imageIndex);
                 photo.SetFileName(file);
                 photo.Refresh();
+                GUIPropertyManager.SetProperty("#BingImage.Title", item.DisplayTitle);
+                GUIPropertyManager.SetProperty("#BingImage.Copyright", item.copyright ?? string.Empty);
+                GUIPropertyManager.SetProperty("#BingImage.Date", item.DisplayDate);
+                GUIPropertyManager.SetProperty("#BingImage.Market", settings.Market);
+                GUIPropertyManager.SetProperty("#BingImage.Image", file);
+                GUIPropertyManager.SetProperty("#BingImage.Index", (imageIndex + 1).ToString());
+                GUIPropertyManager.SetProperty("#BingImage.Count", downloader.Count.ToString());
                 titleLabel.Label = item.DisplayTitle;
                 infoLabel.Label = BuildInfo(item);
                 if (statusLabel != null)
