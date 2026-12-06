@@ -6,7 +6,8 @@ archive the image with its metadata.
 
 This is a clean-room implementation. It does not use or redistribute the
 protected Micropolis `BingImage` binaries; the data comes from Bing's public
-homepage image endpoint:
+homepage image endpoint. The original protected-binary analysis is in
+[`docs/BINGIMAGE-ANYCPU.md`](docs/BINGIMAGE-ANYCPU.md).
 
 ```
 https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=8&mkt=de-DE
