@@ -2,9 +2,11 @@ using System;
 using System.Drawing;
 using MediaPortal.Dialogs;
 using MediaPortal.GUI.Library;
+using MediaPortal.Configuration;
 
 namespace BingImage
 {
+    [PluginIcons("BingImage.PluginIcon.png", "BingImage.PluginIconDisabled.png")]
     public class BingImageWindow : GUIWindow, ISetupForm
     {
         private const int WindowId = 3356;

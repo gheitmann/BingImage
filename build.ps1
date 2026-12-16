@@ -23,6 +23,8 @@ $dll = Join-Path $Output "BingImage.dll"
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" `
     /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll `
     /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Xml.Linq.dll `
+    "/resource:$root\Resources\PluginIcon.png,BingImage.PluginIcon.png" `
+    "/resource:$root\Resources\PluginIconDisabled.png,BingImage.PluginIconDisabled.png" `
         (Join-Path $source "BingImageWindow.cs") `
     (Join-Path $source "BingImageDownloader.cs") `
     (Join-Path $source "BingImageSettings.cs") `
