@@ -7,12 +7,14 @@ that file; the plugin DLL itself is skin-independent.
 
 The MPE1 installs:
 
-- polished files for **DefaultWideHD**, **Backdrop**, **Titan**, **Apollo** and
-  **PureVisionHD 1080** (including the XMAS variant)
-- a **generic fallback** via `GenericSkinFile` into every other installed skin,
-  skipped for the skins above
-- generic media assets `BingImage_panel.png` and `BingImage_focus.png` into the
-  fallback skins
+- polished files for **Backdrop**, **Titan** and **Apollo**
+- per-skin layouts for all 26 selectable MediaPortal 1.39 skins
+  (`Skins\<skin>\BingImage.xml`, scaled from the generic layout to the skin
+  reference resolution; existing skin-local files on DefaultWideHD, LCARS,
+  PureVisionHD and Avalon are never overwritten)
+- a **generic fallback** via `GenericSkinFile` into every other installed skin
+- generic media assets `BingImage_panel.png` and `BingImage_focus.png` into
+  every supported skin
 
 The generic fallback uses `font12`; if a skin does not define it, MediaPortal
 falls back to its built-in debug font. The fallback files are installed with
