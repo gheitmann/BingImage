@@ -36,9 +36,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual installatio
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\BingImage.dll` to
    `<MediaPortal>\plugins\windows\BingImage.dll`.
-3. Copy `Skins\Backdrop\BingImage.xml` to
-   `<MediaPortal>\skin\Backdrop\BingImage.xml` (or use the per-skin layout in
-   `Skins\<skin>\` for any of the 26 selectable 1.39 skins).
+3. Use a skin that provides `BingImage.xml` (Backdrop, Titan and the other
+   maintained MediaPortal 1.39 skins do; see `SKINNING.md`).
 4. Start MediaPortal, enable **Bing Image** in the plugins list and start it
    from the home menu or the plugins menu.
 5. Open the plugin setup to choose the region, archive folder and whether the
@@ -55,8 +54,7 @@ Requirements: Windows, .NET Framework 4.x, MediaPortal 1.39 installed.
 ```
 
 The script compiles `BingImage.dll` as AnyCPU and creates
-`dist\BingImage-1.0.7-AnyCPU.zip`. Per-skin layouts for all 26 selectable 1.39
-skins are generated with `python tools\generate_skins.py`.
+`dist\BingImage-1.0.8-AnyCPU.zip`.
 
 ## Notes
 

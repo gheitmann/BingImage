@@ -35,21 +35,19 @@ if ($LASTEXITCODE -ne 0) { throw "Compilation failed." }
 $stage = Join-Path $Output "package"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Path (Join-Path $stage "Plugins\Windows") -Force | Out-Null
-New-Item -ItemType Directory -Path (Join-Path $stage "Skins") -Force | Out-Null
 New-Item -ItemType Directory -Path (Join-Path $stage "Source") -Force | Out-Null
 Copy-Item $dll (Join-Path $stage "Plugins\Windows\BingImage.dll")
-Copy-Item (Join-Path $root "Skins\*") (Join-Path $stage "Skins") -Recurse -Force
 Copy-Item (Join-Path $root "README.md") (Join-Path $stage "README.md")
 Copy-Item (Join-Path $root "SKINNING.md") (Join-Path $stage "SKINNING.md")
 Copy-Item (Join-Path $root "LICENSE") (Join-Path $stage "LICENSE")
 Copy-Item (Join-Path $source "*.cs") (Join-Path $stage "Source")
 Copy-Item (Join-Path $source "Properties\AssemblyInfo.cs") (Join-Path $stage "Source")
 
-$zip = Join-Path $Output "BingImage-1.0.7-AnyCPU.zip"
+$zip = Join-Path $Output "BingImage-1.0.8-AnyCPU.zip"
 if (Test-Path $zip) { Remove-Item $zip -Force }
 Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zip -CompressionLevel Optimal
 $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
-"$hash  BingImage-1.0.7-AnyCPU.zip" | Set-Content "$zip.sha256" -NoNewline
+"$hash  BingImage-1.0.8-AnyCPU.zip" | Set-Content "$zip.sha256" -NoNewline
 Write-Host "Built $dll"
 Write-Host "Packaged $zip"
 Write-Host "SHA256: $hash"
