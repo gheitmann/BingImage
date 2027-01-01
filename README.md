@@ -1,5 +1,13 @@
 # Bing Image for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/pictures/bing-images
+- Original author(s): Micropolis
+- Licence: No licence information was published in the original extension listing; the MediaPortal 1.39 port is released under GNU GPL v3 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 A small AnyCPU MediaPortal 1 window plugin that shows the current Bing image
 of the day, lets you browse the last eight days, switch the Bing region and
 archive the image with its metadata.
